@@ -1,0 +1,42 @@
+[
+  {
+    "id": 102,
+    "make": "Honda",
+    "model": "CR-V",
+    "year": 2022,
+    "pricePerDay": 65,
+    "image": "https://images.unsplash.com/photo-1568844293986-8d0400bd4745?auto=format&fit=crop&w=800&q=80",
+    "available": true,
+    "type": "SUV"
+  },
+  {
+    "id": 103,
+    "make": "Ford",
+    "model": "Mustang",
+    "year": 2021,
+    "pricePerDay": 80,
+    "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80",
+    "available": true,
+    "type": "Coupe"
+  },
+  {
+    "id": 105,
+    "make": "Mercedes-Benz",
+    "model": "C-Class",
+    "year": 2022,
+    "pricePerDay": 120,
+    "image": "https://images.unsplash.com/photo-1616422285623-13ff0162193c?auto=format&fit=crop&w=800&q=80",
+    "available": true,
+    "type": "Luxury"
+  },
+  {
+    "id": 106,
+    "make": "BMW",
+    "model": "X5",
+    "year": 2023,
+    "pricePerDay": 130,
+    "image": "https://images.unsplash.com/photo-1523983388277-336a66bf9bcd?auto=format&fit=crop&w=800&q=80",
+    "available": true,
+    "type": "SUV"
+  }
+]
